@@ -16,7 +16,7 @@ semester: student.semester
 // Display student information
 function displayStudent(student) {
 console.log("================================");
-console.log(" STUDENT MANAGEMENT APP");
+console.log(" STUDENT MANAGEMENT SYSTEM");
 console.log("================================");
 const info = getStudentInfo(student);
 console.log("Student ID: " + info.id);
